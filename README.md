@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 💸 Expense Tracker App
 
 ## 📜 Description
@@ -77,3 +78,7 @@ For questions, feedback, or support:
 - **Support**: Email [kacper.gorski.contact@gmail.com](mailto:kacper.gorski.contact@gmail.com)
 
 For issues, please open a GitHub Issue. 🚀
+=======
+# Personal-Expense-Tracker
+🧾 Personal Expense Tracker (Java + MySQL)This Personal Expense Tracker is a Java-based desktop application designed to help users efficiently manage and monitor their daily expenses and income. It provides an intuitive interface to record, categorize, and analyze financial transactions, making budgeting and financial tracking simple and effective.
+>>>>>>> 1cc725d8b92c7bc00c10c0f4cd3b15f3845f3122
